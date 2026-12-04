@@ -8,6 +8,8 @@
   
   <script defer src="assets/js/site.js">
 </script>
+  <link rel="stylesheet" href="assets/css/empresa.css">
+  <script defer src="assets/js/empresa.js"></script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -27,26 +29,35 @@
 <a class="button" href="https://wa.me/5521970312432">Falar com vendedor</a>
 </div>
 </header>
-<main id="conteudo">
-<section class="wrap detail">
-<div>
-<small>PIONEIRO MÉDICO &amp; ODONTO</small>
-<h1>A Pioneiro<span>.</span>
-</h1>
-<p>Trabalhamos com venda de equipamentos e assistência técnica odontológica. Aqui você pode conhecer um modelo, entender o que acompanha a compra e falar diretamente com a equipe.</p>
-<a class="button" href="https://wa.me/5521970312432">Conversar com a Pioneiro</a>
-</div>
-<section class="panel">
-<h2>Como podemos ajudar?</h2>
-<h3>Na escolha do equipamento</h3>
-<p>Converse sobre o modelo de interesse, transporte, instalação e condições para sua região.</p>
-<a href="catalogo.html">Conhecer os equipamentos</a>
-<hr>
-<h3>No atendimento técnico</h3>
-<p>Informe o modelo e descreva o problema para solicitar orientação.</p>
-<a href="assistencia.html">Solicitar assistência</a>
-</section>
-</section>
+<main id="conteudo" class="sobre">
+  <section class="historia" aria-labelledby="titulo-historia">
+    <div class="sobre-largura abertura">
+      <div class="relato">
+        <small>A PIONEIRO</small>
+        <h1 id="titulo-historia">Mais de 25 anos ao lado dos dentistas do Rio.</h1>
+        <p>Somos a Pioneiro Médico &amp; Odonto. No Méier, na Zona Norte do Rio, nosso trabalho acompanha a rotina de quem atende na cadeira odontológica. Ajudamos a escolher o equipamento, cuidamos da instalação e atendemos quando é preciso fazer um reparo.</p>
+      </div>
+      <div class="galeria" aria-label="Imagens da Pioneiro">
+        <figure class="visivel"><img src="assets/img/assistencia.jpg" alt="Ilustração de manutenção em cadeira odontológica"><figcaption>Assistência técnica odontológica <small>Cena ilustrativa</small></figcaption></figure>
+        <figure aria-hidden="true"><img src="assets/img/compressor-pioneiro.jpg" alt="Compressor odontológico em material da Pioneiro"><figcaption>Compressores para consultórios</figcaption></figure>
+        <figure aria-hidden="true"><img src="assets/img/hero.jpg" alt="Representação da bomba de vácuo EVOXX EVO 7"><figcaption>Bombas de vácuo EVOXX <small>Imagem ilustrativa</small></figcaption></figure>
+        <button type="button" class="pausa" hidden aria-label="Pausar sequência de imagens">Pausar</button>
+      </div>    </div>
+  </section>
+  <section class="presenca"><div class="sobre-largura presenca-grid"><h2>Do Méier aos consultórios do Rio.</h2><p>Quem procura a Pioneiro também encontra nosso nome nos diretórios dos fabricantes. A Bio-Art lista a equipe no Méier, e a Olsen inclui a Pioneiro em sua relação de assistências técnicas no Rio de Janeiro.</p></div></section>
+  <div class="sobre-largura servicos">
+    <section aria-labelledby="escolha">
+      <h2 id="escolha">Na escolha do equipamento</h2>
+      <p>Quantas salas funcionam ao mesmo tempo? Que tipo de sugador você usa? Nossa conversa começa por aí, para encontrar o compressor ou a bomba de vácuo que acompanha o ritmo da sua clínica.</p>
+      <p>Na cidade do Rio de Janeiro, a entrega e a instalação do equipamento adquirido são gratuitas.</p>
+      <a href="catalogo.html">Conhecer os equipamentos</a>
+    </section>
+    <section aria-labelledby="tecnico">
+      <h2 id="tecnico">Quando é preciso um reparo</h2>
+      <p>Uma cadeira parou entre dois atendimentos? Conte à equipe qual é o modelo e o que mudou no funcionamento. Assim, podemos orientar o próximo passo.</p>
+      <a href="assistencia.html">Solicitar assistência técnica</a>
+    </section>
+  </div>
 </main>
 <footer class="rodape"><div class="rodape-grid">
 <div><a class="marca-rodape" href="index.html"><img src="assets/img/simbolo.jpg" alt=""><span>Pioneiro<small>MÉDICO &amp; ODONTO</small></span></a><p>Equipamentos e assistência técnica odontológica.</p></div>

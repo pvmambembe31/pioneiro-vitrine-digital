@@ -30,3 +30,10 @@
 @media(max-width:650px) {
   .oferta-slide .hero-copy { padding-inline:0; }
 }
+@media(max-width:650px) {
+ .slide .hero-copy h1,.slide .hero-copy h2 { font-size:clamp(1.9rem,7.5vw,2.65rem); max-width:22ch; margin:8px 0; }
+ .slide .hero-copy { padding-block:20px 12px; }
+ .slide .hero-copy p { margin:8px 0; line-height:1.45; }
+ .slide .machine,.slide .arte-marca { height:clamp(140px,40vw,205px); }
+ .slide .arte-marca img { height:80%; }
+}

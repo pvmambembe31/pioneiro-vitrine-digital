@@ -124,3 +124,19 @@ footer p { margin: 0; }
  @keyframes aproximar { from { translate:0 9px; } to { translate:0 0; } }
  }
 }
+@media(max-width:650px) {
+ .wrap { padding-block:24px; }
+ h1,.at-copy h1 { font-size:clamp(1.95rem,8vw,2.7rem); margin:12px 0; }
+ h2 { font-size:1.45rem; }
+ header .bar { padding-block:9px 4px; gap:4px; }
+ header .brand strong { font-size:1.5rem; }
+ header .brand img { width:32px; height:39px; }
+ header nav { justify-content:space-between; gap:0 6px; }
+ header nav a { display:inline-flex; align-items:center; min-height:44px; font-size:.86rem; }
+ header .button { min-height:44px; padding:9px; }
+ .at-hero { margin:18px auto; gap:10px; }
+ .at-hero img { height:170px; }
+ .at-copy { padding-block:4px; }
+ .rodape-grid { gap:16px; padding:24px 0; }
+ .referencia { overflow-wrap:anywhere; }
+}

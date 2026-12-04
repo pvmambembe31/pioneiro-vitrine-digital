@@ -1,4 +1,12 @@
 const filtros = document.querySelector('#filtros');
+const filtrosExtras = filtros.querySelector('.filtros-extra');
+const telaCompacta = matchMedia('(max-width: 650px)');
+function ajustarFiltros() {
+  filtrosExtras.open = !telaCompacta.matches;
+}
+ajustarFiltros();
+telaCompacta.addEventListener('change', ajustarFiltros);
+filtros.addEventListener('submit', event => event.preventDefault());
 const lista = document.querySelector('#lista');
 const contagem = document.querySelector('#contagem');
 const textoBusca = valor => valor.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -57,7 +65,7 @@ function abrirFicha(p) {
     especificacoes.append(campo);
   }
   const fontes = elemento('div', '', 'links');
-  fontes.append(link('Referência técnica', p.fonte));
+  fontes.append(link('Ler referência técnica', p.fonte.startsWith('https://') ? 'referencia.html?modelo=' + encodeURIComponent(p.id) : p.fonte));
   if (p.id === 'evo7') fontes.append(link('Condições da campanha EVO 7', 'evo7.html'));
   const mensagem = 'Olá! Vi o modelo ' + p.marca + ' ' + p.modelo + ' no catálogo da Pioneiro. Podem confirmar a disponibilidade e a capacidade para minha clínica?';
   dados.append(elemento('h3', 'Capacidade de atendimento'), elemento('p', p.indicacao), especificacoes, fontes, link('Consultar este modelo', 'https://wa.me/5521970312432?text=' + encodeURIComponent(mensagem), 'button'));
