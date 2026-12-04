@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo | Pioneiro Médico &amp; Odonto</title>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="dados/produtos.js">
+</script>
+  <script defer src="assets/js/catalogo.js">
+</script>
+  <link rel="stylesheet" href="assets/css/catalogo.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Ir para o conteúdo</a>
+<header>
+<div class="bar">
+<a class="brand" href="index.html" aria-label="Pioneiro Médico & Odonto, início">
+<img src="assets/img/simbolo.jpg" alt="">
+<strong>Pioneiro</strong>
+<small>MÉDICO &amp; ODONTO</small>
+</a>
+<nav aria-label="Principal">
+<a href="index.html">Início</a>
+<a aria-current="page" href="catalogo.html">Catálogo</a>
+<a href="assistencia.html">Assistência técnica</a>
+<a href="empresa.html">A Pioneiro</a>
+</nav>
+<a class="button" href="https://wa.me/5521970312432">Falar com vendedor</a>
+</div>
+</header>
+<main id="conteudo">
+<section class="wrap">
+<small>EQUIPAMENTOS ODONTOLÓGICOS</small>
+<h1>Catálogo<span>.</span>
+</h1>
+<p class="catalog-intro">Escolha uma bomba de vácuo ou um compressor pelo número de consultórios que trabalham ao mesmo tempo. Abra a ficha para conferir o tipo de sugador. <strong>Entrega e instalação gratuitas na cidade do Rio de Janeiro.</strong></p>
+<form class="catalog-filters" id="filtros" role="search">
+<label>Buscar modelo<input name="busca" type="search" placeholder="Ex.: EVO7 ou Top Silence"></label>
+<label>Marca<select name="marca"><option value="">Todas as marcas</option><option>EVOXX</option><option>AirZap</option><option>Chiaperini</option></select></label>
+<label>Linha<select name="linha"><option value="">Todas as linhas</option><option>Bombas de vácuo</option><option>Compressores</option><option>Top Silence</option><option>Dental Air</option><option>BPO</option></select></label>
+<label>Consultórios em uso<select name="salas"><option value="">Qualquer quantidade</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option><option value="consulta">Sob dimensionamento</option></select></label>
+<button type="reset" class="button">Limpar filtros</button></form>
+<p>A escala mostra a maior capacidade documentada para cada configuração. Confira na ficha se ela considera sugador a ar ou bomba de vácuo. Modelos sob dimensionamento aparecem na opção própria.</p>
+<p id="contagem" role="status">
+</p>
+<div id="lista">
+</div>
+<noscript>
+<a href="evo7.html">Bomba de vácuo EVOXX EVO 7</a>
+</noscript>
+</section>
+<dialog id="ficha-produto" class="equip janela" aria-labelledby="titulo-produto">
+<div class="janela-interior">
+<button class="fechar" type="button" aria-label="Fechar ficha" autofocus>×</button>
+<div id="conteudo-ficha"></div>
+</div>
+</dialog>
+</main>
+<footer class="rodape"><div class="rodape-grid">
+<div><a class="marca-rodape" href="index.html"><img src="assets/img/simbolo.jpg" alt=""><span>Pioneiro<small>MÉDICO &amp; ODONTO</small></span></a><p>Equipamentos e assistência técnica odontológica.</p></div>
+<div><h2>Explore</h2><a href="catalogo.html">Catálogo de equipamentos</a><a href="assistencia.html">Assistência técnica</a><a href="empresa.html">A Pioneiro</a></div>
+<div><h2>Fale com a equipe</h2><a href="https://wa.me/5521970312432">WhatsApp · (21) 97031-2432</a><p>Na compra de equipamentos: entrega e instalação gratuitas na cidade do Rio de Janeiro.</p></div>
+</div></footer>
+</body>
+</html>

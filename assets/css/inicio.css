@@ -1,0 +1,32 @@
+.carrossel { display: grid; isolation: isolate; background: #edf2f3; }
+/* As três cenas ocupam a mesma célula. A maior define a altura da faixa. */
+.slide { grid-area: 1 / 1; opacity: 0; pointer-events: none; transition: opacity 1.2s ease-in-out; }
+.slide.ativa { opacity: 1; z-index: 1; }
+@media (prefers-reduced-motion: reduce) {
+  .slide { transition: none; }
+}
+.slide { min-height: 485px; display: flex; align-items: center; }
+.slide .hero-copy { padding-block: 72px; }
+.slide .hero-copy h1,.slide .hero-copy h2 { font-size: clamp(2.7rem,5.1vw,5rem); line-height: 1.04; letter-spacing: -.055em; max-width: 11ch; margin: 16px 0; }
+.slide .hero-copy p { max-width: min(38ch,42vw); }
+.marca-slide { background: #e8f0f2; }
+.arte-marca { position: absolute; inset: 0 0 0 auto; width: 53%; display: grid; place-items:center; z-index:-1; background: radial-gradient(ellipse at 85% 15%,#237074,transparent 55%),linear-gradient(135deg,#142c48 48%,#511833); clip-path:polygon(16% 0,100% 0,100% 100%,0 100%); }
+.arte-marca img { height: clamp(200px,22vw,305px); width: auto; max-width: 75%; object-fit: contain; border-radius: 18px; box-shadow: 0 20px 65px #07152566; }
+@media(max-width:650px) {
+  .slide { min-height:0; }
+  .slide .machine, .slide .arte-marca { margin-top:auto; }
+  .slide .hero-copy { padding-block: 28px; }
+  .slide .hero-copy h1,.slide .hero-copy h2 { max-width:16ch; }
+  .slide .hero-copy p { max-width:none; }
+  .arte-marca { position:static; width:100%; height:230px; clip-path:none; }
+  .arte-marca img { height:185px; }
+}
+
+.oferta-slide { background:#182d42; color:white; }
+.oferta-slide::before { background:linear-gradient(90deg,#182d42 30%,#182d42f0 40%,#182d4230 68%,transparent); }
+.oferta-slide .hero-copy h1 { max-width:12ch; }
+.oferta-slide em { color:#78e0d9; font-style:normal; }
+.oferta-slide .hero-copy p { color:#edf6f8; }
+@media(max-width:650px) {
+  .oferta-slide .hero-copy { padding-inline:0; }
+}

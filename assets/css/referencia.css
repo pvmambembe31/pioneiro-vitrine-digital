@@ -1,0 +1,4 @@
+.referencia { max-width: 52rem; }
+.referencia table { width: 100%; border-collapse: collapse; }
+.referencia th, .referencia td { text-align: left; padding: .75rem; border-bottom: 1px solid var(--line); }
+.referencia caption { text-align: left; font-size: 1.35rem; font-weight: 700; margin: 1rem 0; }
